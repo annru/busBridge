@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">公交助手</string>
+    <string name="accessibility_label">公交助手（百度地图实时读取）</string>
+    <string name="accessibility_desc">读取百度地图公交到站页面中的到站分钟数并同步到局域网人生系统</string>
+</resources>
